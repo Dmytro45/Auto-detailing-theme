@@ -1,0 +1,31 @@
+/*
+Theme Name: ApexGlow Auto Detailing
+Theme URI: https://github.com/yourusername/apexglow
+Author: Dmytro Petryna
+Description: Premium Auto Detailing landing page built with Bootstrap 5 and WordPress ACF.
+Version: 1.0
+Requires PHP: 7.4
+*/
+/* Стилі для полей нашої форми */
+#book .form-control, #book .form-select {
+    background-color: #fafafa !important;
+    border: 1px solid #e5e5e5 !important;
+    color: #1e1e1e !important;
+    padding: 12px !important;
+}
+
+/* Колір плейсхолдерів */
+#book .form-control::placeholder {
+    color: #a3a3a3 !important;
+}
+/* Робимо так, щоб body мав такий же темний колір, тоді навіть при мікро-відступах нічого не блиматиме білим */
+body {
+    background-color: #121212 !important;
+}
+
+/* Примусово приклеюємо футер до попередньої секції */
+footer, .site-footer {
+    margin-top: 0 !important;
+    padding-top: 40px !important; /* Якщо треба додати відступ всередині самого футера */
+    background-color: #121212 !important; /* Переконайся, що у футера той самий колір */
+}
